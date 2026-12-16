@@ -1,6 +1,46 @@
 {
   "episodes": [
     {
+      "id": "21-jump-street",
+      "title": "21 Jump Street",
+      "year": 2012,
+      "director": "Christopher Miller, Phil Lord",
+      "episodeDate": "2026-12-15",
+      "spotifyUrl": "https://open.spotify.com/show/1lUPomulZRPquVAOOd56EW",
+      "applePodcastsUrl": "https://podcasts.apple.com/au/podcast/21-jump-street-with-bill-simmons-chris-ryan-and/id1268527882?i=1000807554161&uo=4",
+      "hosts": [
+        "Bill Simmons",
+        "Chris Ryan",
+        "Craig Horlbeck"
+      ],
+      "guests": [],
+      "genres": [
+        "Comedy",
+        "Action",
+        "Crime"
+      ],
+      "streaming": {
+        "netflix": false,
+        "stan": true,
+        "primeVideo": true,
+        "disneyPlus": false,
+        "binge": false,
+        "paramount": false,
+        "appleTv": false,
+        "hboMax": false,
+        "rentBuy": [
+          "Amazon",
+          "Apple TV"
+        ]
+      },
+      "lastStreamingCheck": "2026-12-16",
+      "communityRating": {
+        "average": 0,
+        "votes": 0
+      },
+      "studio": "sony"
+    },
+    {
       "id": "any-given-sunday-live-2026-12-08",
       "title": "Any Given Sunday (Live)",
       "year": 1999,
@@ -29,7 +69,7 @@
         "hboMax": false,
         "rentBuy": []
       },
-      "lastStreamingCheck": "2026-12-08",
+      "lastStreamingCheck": "2026-12-16",
       "communityRating": {
         "average": 0,
         "votes": 0
@@ -1397,7 +1437,7 @@
         "hboMax": false,
         "rentBuy": []
       },
-      "lastStreamingCheck": "2026-12-08",
+      "lastStreamingCheck": "2026-12-16",
       "communityRating": {
         "average": 0,
         "votes": 0
@@ -2148,7 +2188,7 @@
         "hboMax": false,
         "rentBuy": []
       },
-      "lastStreamingCheck": "2026-12-08",
+      "lastStreamingCheck": "2026-12-16",
       "communityRating": {
         "average": 0,
         "votes": 0
@@ -4163,7 +4203,7 @@
         "hboMax": false,
         "rentBuy": []
       },
-      "lastStreamingCheck": "2026-12-08",
+      "lastStreamingCheck": "2026-12-16",
       "communityRating": {
         "average": 0,
         "votes": 0
@@ -6508,7 +6548,7 @@
         "hboMax": false,
         "rentBuy": []
       },
-      "lastStreamingCheck": "2026-12-08",
+      "lastStreamingCheck": "2026-12-16",
       "communityRating": {
         "average": 0,
         "votes": 0
@@ -6781,7 +6821,7 @@
         "hboMax": false,
         "rentBuy": []
       },
-      "lastStreamingCheck": "2026-12-08",
+      "lastStreamingCheck": "2026-12-16",
       "communityRating": {
         "average": 0,
         "votes": 0
@@ -7906,7 +7946,7 @@
         "hboMax": false,
         "rentBuy": []
       },
-      "lastStreamingCheck": "2026-12-08",
+      "lastStreamingCheck": "2026-12-16",
       "communityRating": {
         "average": 0,
         "votes": 0
@@ -9192,7 +9232,7 @@
         "hboMax": false,
         "rentBuy": []
       },
-      "lastStreamingCheck": "2026-12-08",
+      "lastStreamingCheck": "2026-12-16",
       "communityRating": {
         "average": 0,
         "votes": 0
@@ -10123,7 +10163,7 @@
         "hboMax": false,
         "rentBuy": []
       },
-      "lastStreamingCheck": "2026-12-08",
+      "lastStreamingCheck": "2026-12-16",
       "communityRating": {
         "average": 0,
         "votes": 0
@@ -10779,7 +10819,7 @@
         "hboMax": false,
         "rentBuy": []
       },
-      "lastStreamingCheck": "2026-12-08",
+      "lastStreamingCheck": "2026-12-16",
       "communityRating": {
         "average": 0,
         "votes": 0
@@ -11006,7 +11046,7 @@
         "hboMax": false,
         "rentBuy": []
       },
-      "lastStreamingCheck": "2026-12-08",
+      "lastStreamingCheck": "2026-12-16",
       "communityRating": {
         "average": 0,
         "votes": 0
@@ -11705,7 +11745,7 @@
         "hboMax": false,
         "rentBuy": []
       },
-      "lastStreamingCheck": "2026-12-08",
+      "lastStreamingCheck": "2026-12-16",
       "communityRating": {
         "average": 0,
         "votes": 0
@@ -12401,7 +12441,7 @@
         "hboMax": false,
         "rentBuy": []
       },
-      "lastStreamingCheck": "2026-12-08",
+      "lastStreamingCheck": "2026-12-16",
       "communityRating": {
         "average": 0,
         "votes": 0
@@ -12515,7 +12555,7 @@
         "hboMax": false,
         "rentBuy": []
       },
-      "lastStreamingCheck": "2026-12-08",
+      "lastStreamingCheck": "2026-12-16",
       "communityRating": {
         "average": 0,
         "votes": 0
@@ -14860,7 +14900,7 @@
         "hboMax": false,
         "rentBuy": []
       },
-      "lastStreamingCheck": "2026-12-08",
+      "lastStreamingCheck": "2026-12-16",
       "communityRating": {
         "average": 0,
         "votes": 0
@@ -16864,7 +16904,7 @@
         "hboMax": false,
         "rentBuy": []
       },
-      "lastStreamingCheck": "2026-12-08",
+      "lastStreamingCheck": "2026-12-16",
       "communityRating": {
         "average": 0,
         "votes": 0
@@ -18557,7 +18597,7 @@
         "hboMax": false,
         "rentBuy": []
       },
-      "lastStreamingCheck": "2026-12-08",
+      "lastStreamingCheck": "2026-12-16",
       "communityRating": {
         "average": 0,
         "votes": 0
