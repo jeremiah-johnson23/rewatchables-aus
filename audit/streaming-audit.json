@@ -1,7 +1,200 @@
 {
-  "date": "2026-12-03",
+  "date": "2027-01-02",
   "queryLevel": "full",
   "rows": [
+    {
+      "id": "weekend-at-bernie-s",
+      "title": "Weekend at Bernie's",
+      "year": 1989,
+      "director": "Ted Kotcheff",
+      "grade": "verified",
+      "reasons": [],
+      "director_check": "match",
+      "old": {
+        "netflix": false,
+        "stan": false,
+        "primeVideo": false,
+        "disneyPlus": false,
+        "binge": false,
+        "paramount": false,
+        "appleTv": false,
+        "hboMax": false
+      },
+      "oldRentBuy": [
+        "Apple TV"
+      ],
+      "jw": {
+        "id": "tm139586",
+        "title": "Weekend at Bernie's",
+        "year": 1989,
+        "url": "https://www.justwatch.com/au/movie/weekend-at-bernies",
+        "imdb": "tt0098627",
+        "directors": [
+          "Ted Kotcheff"
+        ]
+      },
+      "new": {
+        "netflix": false,
+        "stan": false,
+        "primeVideo": false,
+        "disneyPlus": false,
+        "binge": false,
+        "paramount": false,
+        "appleTv": false,
+        "hboMax": false
+      },
+      "newRentBuy": [
+        "Apple TV"
+      ],
+      "added": [],
+      "removed": [],
+      "applied": true
+    },
+    {
+      "id": "scarface",
+      "title": "Scarface",
+      "year": 1983,
+      "director": "Brian De Palma",
+      "grade": "verified",
+      "reasons": [],
+      "director_check": "match",
+      "old": {
+        "netflix": false,
+        "stan": false,
+        "primeVideo": false,
+        "disneyPlus": false,
+        "binge": false,
+        "paramount": true,
+        "appleTv": false,
+        "hboMax": false
+      },
+      "oldRentBuy": [
+        "Amazon",
+        "Apple TV"
+      ],
+      "jw": {
+        "id": "tm59031",
+        "title": "Scarface",
+        "year": 1983,
+        "url": "https://www.justwatch.com/au/movie/scarface",
+        "imdb": "tt0086250",
+        "directors": [
+          "Brian De Palma"
+        ]
+      },
+      "new": {
+        "netflix": false,
+        "stan": false,
+        "primeVideo": false,
+        "disneyPlus": false,
+        "binge": false,
+        "paramount": true,
+        "appleTv": false,
+        "hboMax": false
+      },
+      "newRentBuy": [
+        "Amazon",
+        "Apple TV"
+      ],
+      "added": [],
+      "removed": [],
+      "applied": true
+    },
+    {
+      "id": "21-jump-street",
+      "title": "21 Jump Street",
+      "year": 2012,
+      "director": "Christopher Miller, Phil Lord",
+      "grade": "verified",
+      "reasons": [],
+      "director_check": "match",
+      "old": {
+        "netflix": false,
+        "stan": true,
+        "primeVideo": true,
+        "disneyPlus": false,
+        "binge": false,
+        "paramount": false,
+        "appleTv": false,
+        "hboMax": false
+      },
+      "oldRentBuy": [
+        "Amazon",
+        "Apple TV"
+      ],
+      "jw": {
+        "id": "tm46613",
+        "title": "21 Jump Street",
+        "year": 2012,
+        "url": "https://www.justwatch.com/au/movie/21-jump-street",
+        "imdb": "tt1232829",
+        "directors": [
+          "Phil Lord",
+          "Christopher Miller"
+        ]
+      },
+      "new": {
+        "netflix": false,
+        "stan": true,
+        "primeVideo": true,
+        "disneyPlus": false,
+        "binge": false,
+        "paramount": false,
+        "appleTv": false,
+        "hboMax": false
+      },
+      "newRentBuy": [
+        "Amazon",
+        "Apple TV"
+      ],
+      "added": [],
+      "removed": [],
+      "applied": true
+    },
+    {
+      "id": "any-given-sunday-live-2026-12-08",
+      "title": "Any Given Sunday (Live)",
+      "year": 1999,
+      "director": "Oliver Stone",
+      "grade": "verified",
+      "reasons": [],
+      "director_check": "match",
+      "old": {
+        "netflix": false,
+        "stan": false,
+        "primeVideo": false,
+        "disneyPlus": false,
+        "binge": false,
+        "paramount": false,
+        "appleTv": false,
+        "hboMax": false
+      },
+      "oldRentBuy": [],
+      "jw": {
+        "id": "tm53419",
+        "title": "Any Given Sunday",
+        "year": 1999,
+        "url": "https://www.justwatch.com/au/movie/any-given-sunday",
+        "imdb": "tt0146838",
+        "directors": [
+          "Oliver Stone"
+        ]
+      },
+      "new": {
+        "netflix": false,
+        "stan": false,
+        "primeVideo": false,
+        "disneyPlus": false,
+        "binge": false,
+        "paramount": false,
+        "appleTv": false,
+        "hboMax": false
+      },
+      "newRentBuy": [],
+      "added": [],
+      "removed": [],
+      "applied": true
+    },
     {
       "id": "the-karate-kid-part-iii",
       "title": "The Karate Kid Part III",
@@ -61,7 +254,7 @@
       "reasons": [],
       "director_check": "match",
       "old": {
-        "netflix": true,
+        "netflix": false,
         "stan": true,
         "primeVideo": false,
         "disneyPlus": true,
@@ -99,9 +292,7 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [
-        "netflix"
-      ],
+      "removed": [],
       "applied": true
     },
     {
@@ -288,7 +479,7 @@
       "new": {
         "netflix": false,
         "stan": false,
-        "primeVideo": false,
+        "primeVideo": true,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -298,7 +489,9 @@
       "newRentBuy": [
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "primeVideo"
+      ],
       "removed": [],
       "applied": true
     },
@@ -415,7 +608,7 @@
         "stan": true,
         "primeVideo": true,
         "disneyPlus": false,
-        "binge": true,
+        "binge": false,
         "paramount": true,
         "appleTv": false,
         "hboMax": false
@@ -437,7 +630,7 @@
       "new": {
         "netflix": false,
         "stan": true,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": true,
@@ -450,7 +643,7 @@
       ],
       "added": [],
       "removed": [
-        "binge"
+        "primeVideo"
       ],
       "applied": true
     },
@@ -565,7 +758,7 @@
         "stan": true,
         "primeVideo": true,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": false,
         "appleTv": false,
         "hboMax": false
@@ -586,7 +779,7 @@
       },
       "new": {
         "netflix": false,
-        "stan": true,
+        "stan": false,
         "primeVideo": true,
         "disneyPlus": false,
         "binge": true,
@@ -598,10 +791,10 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "binge"
+      "added": [],
+      "removed": [
+        "stan"
       ],
-      "removed": [],
       "applied": true
     },
     {
@@ -791,7 +984,7 @@
         "stan": true,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": false,
         "appleTv": false,
         "hboMax": false
@@ -800,7 +993,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "binge"
+      ],
       "removed": [],
       "applied": true
     },
@@ -1146,10 +1341,7 @@
         "appleTv": false,
         "hboMax": false
       },
-      "newRentBuy": [
-        "Amazon",
-        "Apple TV"
-      ],
+      "newRentBuy": [],
       "added": [],
       "removed": [],
       "applied": true
@@ -1273,6 +1465,7 @@
         "hboMax": false
       },
       "oldRentBuy": [
+        "Amazon",
         "Apple TV"
       ],
       "jw": {
@@ -1280,7 +1473,7 @@
         "title": "Single White Female",
         "year": 1992,
         "url": "https://www.justwatch.com/au/movie/jeune-femme-cherche-colocataire",
-        "imdb": "tt0105414",
+        "imdb": "tt28788996",
         "directors": [
           "Barbet Schroeder"
         ]
@@ -1532,8 +1725,8 @@
         "url": "https://www.justwatch.com/au/movie/theres-something-about-mary",
         "imdb": "tt0129387",
         "directors": [
-          "Bobby Farrelly",
-          "Peter Farrelly"
+          "Peter Farrelly",
+          "Bobby Farrelly"
         ]
       },
       "new": {
@@ -1693,13 +1886,16 @@
         "binge": true,
         "paramount": false,
         "appleTv": false,
-        "hboMax": true
+        "hboMax": false
       },
       "newRentBuy": [
+        "Amazon",
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "hboMax"
+      ],
       "applied": true
     },
     {
@@ -1788,10 +1984,7 @@
         "appleTv": false,
         "hboMax": false
       },
-      "newRentBuy": [
-        "Amazon",
-        "Apple TV"
-      ],
+      "newRentBuy": [],
       "added": [],
       "removed": [],
       "applied": true
@@ -1806,7 +1999,7 @@
       "director_check": "match",
       "old": {
         "netflix": false,
-        "stan": true,
+        "stan": false,
         "primeVideo": true,
         "disneyPlus": false,
         "binge": false,
@@ -1843,9 +2036,7 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [
-        "stan"
-      ],
+      "removed": [],
       "applied": true
     },
     {
@@ -1883,7 +2074,7 @@
       "new": {
         "netflix": false,
         "stan": false,
-        "primeVideo": false,
+        "primeVideo": true,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -1894,7 +2085,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "primeVideo"
+      ],
       "removed": [],
       "applied": true
     },
@@ -1931,7 +2124,7 @@
         ]
       },
       "new": {
-        "netflix": true,
+        "netflix": false,
         "stan": true,
         "primeVideo": false,
         "disneyPlus": false,
@@ -1945,7 +2138,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "netflix"
+      ],
       "applied": true
     },
     {
@@ -1959,7 +2154,7 @@
       "old": {
         "netflix": false,
         "stan": true,
-        "primeVideo": false,
+        "primeVideo": true,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -1994,9 +2189,7 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "primeVideo"
-      ],
+      "added": [],
       "removed": [],
       "applied": true
     },
@@ -2035,7 +2228,7 @@
       },
       "new": {
         "netflix": false,
-        "stan": false,
+        "stan": true,
         "primeVideo": true,
         "disneyPlus": false,
         "binge": false,
@@ -2047,7 +2240,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "stan"
+      ],
       "removed": [],
       "applied": true
     },
@@ -2086,7 +2281,7 @@
       "new": {
         "netflix": false,
         "stan": false,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -2098,7 +2293,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "primeVideo"
+      ],
       "applied": true
     },
     {
@@ -2138,16 +2335,15 @@
         "stan": true,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": false,
         "appleTv": false,
         "hboMax": false
       },
-      "newRentBuy": [
-        "Amazon",
-        "Apple TV"
+      "newRentBuy": [],
+      "added": [
+        "binge"
       ],
-      "added": [],
       "removed": [],
       "applied": true
     },
@@ -2194,7 +2390,6 @@
         "hboMax": false
       },
       "newRentBuy": [
-        "Amazon",
         "Apple TV"
       ],
       "added": [],
@@ -2638,7 +2833,7 @@
       "new": {
         "netflix": false,
         "stan": true,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -2650,7 +2845,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "primeVideo"
+      ],
       "applied": true
     },
     {
@@ -3126,9 +3323,9 @@
         "url": "https://www.justwatch.com/au/movie/flying-high",
         "imdb": "tt0080339",
         "directors": [
-          "David Zucker",
           "Jerry Zucker",
-          "Jim Abrahams"
+          "Jim Abrahams",
+          "David Zucker"
         ]
       },
       "new": {
@@ -3158,7 +3355,7 @@
       "reasons": [],
       "director_check": "match",
       "old": {
-        "netflix": true,
+        "netflix": false,
         "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
@@ -3196,9 +3393,7 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [
-        "netflix"
-      ],
+      "removed": [],
       "applied": true
     },
     {
@@ -3288,7 +3483,7 @@
         "stan": false,
         "primeVideo": true,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": false,
         "appleTv": false,
         "hboMax": false
@@ -3297,7 +3492,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "binge"
+      ],
       "removed": [],
       "applied": true
     },
@@ -3486,7 +3683,7 @@
       "new": {
         "netflix": false,
         "stan": true,
-        "primeVideo": false,
+        "primeVideo": true,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -3497,7 +3694,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "primeVideo"
+      ],
       "removed": [],
       "applied": true
     },
@@ -3586,7 +3785,7 @@
       "new": {
         "netflix": false,
         "stan": false,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -3598,7 +3797,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "primeVideo"
+      ],
       "applied": true
     },
     {
@@ -3625,7 +3826,7 @@
       ],
       "jw": {
         "id": "tm244208",
-        "title": "It",
+        "title": "IT",
         "year": 2017,
         "url": "https://www.justwatch.com/au/movie/it-2017",
         "imdb": "tt1396484",
@@ -3778,7 +3979,7 @@
         "title": "Die Hard: With a Vengeance",
         "year": 1995,
         "url": "https://www.justwatch.com/au/movie/die-hard-3",
-        "imdb": "tt0112864",
+        "imdb": "tt5247302",
         "directors": [
           "John McTiernan"
         ]
@@ -3928,7 +4129,7 @@
         "title": "Out for Justice",
         "year": 1991,
         "url": "https://www.justwatch.com/au/movie/out-for-justice",
-        "imdb": "tt0425995",
+        "imdb": "tt0102614",
         "directors": [
           "John Flynn"
         ]
@@ -4123,7 +4324,7 @@
         "title": "Star Wars",
         "year": 1977,
         "url": "https://www.justwatch.com/au/movie/star-wars-episode-iv-a-new-hope",
-        "imdb": "tt32640028",
+        "imdb": "tt0076759",
         "directors": [
           "George Lucas"
         ]
@@ -4173,7 +4374,7 @@
         "title": "Star Wars",
         "year": 1977,
         "url": "https://www.justwatch.com/au/movie/star-wars-episode-iv-a-new-hope",
-        "imdb": "tt32640028",
+        "imdb": "tt0076759",
         "directors": [
           "George Lucas"
         ]
@@ -4258,7 +4459,7 @@
         "netflix": false,
         "stan": false,
         "primeVideo": false,
-        "disneyPlus": false,
+        "disneyPlus": true,
         "binge": false,
         "paramount": true,
         "appleTv": false,
@@ -4292,9 +4493,7 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "disneyPlus"
-      ],
+      "added": [],
       "removed": [],
       "applied": true
     },
@@ -4583,7 +4782,7 @@
       "new": {
         "netflix": false,
         "stan": true,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -4595,7 +4794,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "primeVideo"
+      ],
       "applied": true
     },
     {
@@ -5059,7 +5260,7 @@
       "old": {
         "netflix": false,
         "stan": false,
-        "primeVideo": false,
+        "primeVideo": true,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -5094,9 +5295,7 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "primeVideo"
-      ],
+      "added": [],
       "removed": [],
       "applied": true
     },
@@ -5375,7 +5574,7 @@
         ]
       },
       "new": {
-        "netflix": true,
+        "netflix": false,
         "stan": true,
         "primeVideo": false,
         "disneyPlus": false,
@@ -5389,7 +5588,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "netflix"
+      ],
       "applied": true
     },
     {
@@ -5504,7 +5705,7 @@
       "old": {
         "netflix": false,
         "stan": false,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -5540,9 +5741,7 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [
-        "primeVideo"
-      ],
+      "removed": [],
       "applied": true
     },
     {
@@ -5879,7 +6078,7 @@
       },
       "new": {
         "netflix": false,
-        "stan": true,
+        "stan": false,
         "primeVideo": false,
         "disneyPlus": true,
         "binge": false,
@@ -5892,7 +6091,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "stan"
+      ],
       "applied": true
     },
     {
@@ -5932,7 +6133,7 @@
         "stan": true,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": true,
         "appleTv": false,
         "hboMax": false
@@ -5941,7 +6142,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "binge"
+      ],
       "removed": [],
       "applied": true
     },
@@ -5982,7 +6185,7 @@
         "stan": true,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": true,
         "appleTv": false,
         "hboMax": false
@@ -5991,7 +6194,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "binge"
+      ],
       "removed": [],
       "applied": true
     },
@@ -6355,7 +6560,7 @@
       "director_check": "match",
       "old": {
         "netflix": false,
-        "stan": false,
+        "stan": true,
         "primeVideo": false,
         "disneyPlus": false,
         "binge": true,
@@ -6391,9 +6596,7 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "stan"
-      ],
+      "added": [],
       "removed": [],
       "applied": true
     },
@@ -6710,7 +6913,7 @@
         "stan": true,
         "primeVideo": false,
         "disneyPlus": true,
-        "binge": false,
+        "binge": true,
         "paramount": true,
         "appleTv": true,
         "hboMax": false
@@ -6743,9 +6946,7 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "binge"
-      ],
+      "added": [],
       "removed": [],
       "applied": true
     },
@@ -7332,9 +7533,9 @@
         ]
       },
       "new": {
-        "netflix": false,
+        "netflix": true,
         "stan": true,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -7345,8 +7546,12 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
-      "removed": [],
+      "added": [
+        "netflix"
+      ],
+      "removed": [
+        "primeVideo"
+      ],
       "applied": true
     },
     {
@@ -7584,7 +7789,7 @@
       "new": {
         "netflix": false,
         "stan": true,
-        "primeVideo": false,
+        "primeVideo": true,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -7595,7 +7800,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "primeVideo"
+      ],
       "removed": [],
       "applied": true
     },
@@ -7760,9 +7967,9 @@
       "old": {
         "netflix": false,
         "stan": true,
-        "primeVideo": false,
+        "primeVideo": true,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": false,
         "appleTv": false,
         "hboMax": true
@@ -7786,7 +7993,7 @@
         "stan": true,
         "primeVideo": true,
         "disneyPlus": false,
-        "binge": true,
+        "binge": false,
         "paramount": false,
         "appleTv": false,
         "hboMax": true
@@ -7795,11 +8002,10 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "primeVideo",
+      "added": [],
+      "removed": [
         "binge"
       ],
-      "removed": [],
       "applied": true
     },
     {
@@ -7812,7 +8018,7 @@
       "director_check": "match",
       "old": {
         "netflix": true,
-        "stan": true,
+        "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
@@ -7849,9 +8055,7 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [
-        "stan"
-      ],
+      "removed": [],
       "applied": true
     },
     {
@@ -7965,7 +8169,7 @@
       "old": {
         "netflix": true,
         "stan": false,
-        "primeVideo": false,
+        "primeVideo": true,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -7996,13 +8200,8 @@
         "appleTv": false,
         "hboMax": false
       },
-      "newRentBuy": [
-        "Amazon",
-        "Apple TV"
-      ],
-      "added": [
-        "primeVideo"
-      ],
+      "newRentBuy": [],
+      "added": [],
       "removed": [],
       "applied": true
     },
@@ -8098,10 +8297,7 @@
         "appleTv": false,
         "hboMax": false
       },
-      "newRentBuy": [
-        "Amazon",
-        "Apple TV"
-      ],
+      "newRentBuy": [],
       "added": [],
       "removed": [],
       "applied": true
@@ -8191,7 +8387,7 @@
       "new": {
         "netflix": false,
         "stan": false,
-        "primeVideo": false,
+        "primeVideo": true,
         "disneyPlus": false,
         "binge": true,
         "paramount": false,
@@ -8202,7 +8398,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "primeVideo"
+      ],
       "removed": [],
       "applied": true
     },
@@ -8311,7 +8509,7 @@
       "old": {
         "netflix": false,
         "stan": false,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -8347,9 +8545,7 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [
-        "primeVideo"
-      ],
+      "removed": [],
       "applied": true
     },
     {
@@ -8689,7 +8885,6 @@
         "hboMax": true
       },
       "newRentBuy": [
-        "Amazon",
         "Apple TV"
       ],
       "added": [],
@@ -8805,7 +9000,7 @@
       "reasons": [],
       "director_check": "match",
       "old": {
-        "netflix": true,
+        "netflix": false,
         "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
@@ -8843,9 +9038,7 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [
-        "netflix"
-      ],
+      "removed": [],
       "applied": true
     },
     {
@@ -9077,8 +9270,8 @@
         "url": "https://www.justwatch.com/au/movie/this-is-the-end",
         "imdb": "tt1245492",
         "directors": [
-          "Evan Goldberg",
-          "Seth Rogen"
+          "Seth Rogen",
+          "Evan Goldberg"
         ]
       },
       "new": {
@@ -9192,7 +9385,6 @@
         "hboMax": false
       },
       "newRentBuy": [
-        "Amazon",
         "Apple TV"
       ],
       "added": [],
@@ -9284,7 +9476,7 @@
       "new": {
         "netflix": false,
         "stan": false,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -9296,7 +9488,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "primeVideo"
+      ],
       "applied": true
     },
     {
@@ -9612,7 +9806,7 @@
         "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": true,
+        "binge": false,
         "paramount": false,
         "appleTv": false,
         "hboMax": false
@@ -9646,9 +9840,7 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [
-        "binge"
-      ],
+      "removed": [],
       "applied": true
     },
     {
@@ -9785,7 +9977,7 @@
       },
       "new": {
         "netflix": false,
-        "stan": true,
+        "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
@@ -9798,7 +9990,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "stan"
+      ],
       "applied": true
     },
     {
@@ -9837,7 +10031,7 @@
         "netflix": false,
         "stan": true,
         "primeVideo": false,
-        "disneyPlus": false,
+        "disneyPlus": true,
         "binge": true,
         "paramount": false,
         "appleTv": false,
@@ -9847,7 +10041,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "disneyPlus"
+      ],
       "removed": [],
       "applied": true
     },
@@ -9939,7 +10135,7 @@
         "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
-        "paramount": true,
+        "paramount": false,
         "appleTv": false,
         "hboMax": false
       },
@@ -9948,7 +10144,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "paramount"
+      ],
       "applied": true
     },
     {
@@ -9986,7 +10184,7 @@
       "new": {
         "netflix": false,
         "stan": false,
-        "primeVideo": false,
+        "primeVideo": true,
         "disneyPlus": false,
         "binge": true,
         "paramount": false,
@@ -9997,7 +10195,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "primeVideo"
+      ],
       "removed": [],
       "applied": true
     },
@@ -10381,7 +10581,7 @@
         "netflix": false,
         "stan": true,
         "primeVideo": false,
-        "disneyPlus": true,
+        "disneyPlus": false,
         "binge": false,
         "paramount": true,
         "appleTv": false,
@@ -10392,7 +10592,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "disneyPlus"
+      ],
       "applied": true
     },
     {
@@ -10558,7 +10760,7 @@
         "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": true,
+        "binge": false,
         "paramount": false,
         "appleTv": false,
         "hboMax": false
@@ -10592,9 +10794,7 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [
-        "binge"
-      ],
+      "removed": [],
       "applied": true
     },
     {
@@ -11208,7 +11408,7 @@
         "stan": true,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": false,
         "appleTv": false,
         "hboMax": false
@@ -11231,7 +11431,7 @@
         "netflix": false,
         "stan": true,
         "primeVideo": false,
-        "disneyPlus": false,
+        "disneyPlus": true,
         "binge": true,
         "paramount": false,
         "appleTv": false,
@@ -11242,7 +11442,7 @@
         "Apple TV"
       ],
       "added": [
-        "binge"
+        "disneyPlus"
       ],
       "removed": [],
       "applied": true
@@ -11630,12 +11830,12 @@
         ]
       },
       "new": {
-        "netflix": false,
-        "stan": false,
+        "netflix": true,
+        "stan": true,
         "primeVideo": false,
-        "disneyPlus": false,
+        "disneyPlus": true,
         "binge": true,
-        "paramount": false,
+        "paramount": true,
         "appleTv": false,
         "hboMax": false
       },
@@ -11643,7 +11843,12 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "netflix",
+        "stan",
+        "disneyPlus",
+        "paramount"
+      ],
       "removed": [],
       "applied": true
     },
@@ -11658,7 +11863,7 @@
       "old": {
         "netflix": false,
         "stan": false,
-        "primeVideo": false,
+        "primeVideo": true,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -11693,9 +11898,7 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "primeVideo"
-      ],
+      "added": [],
       "removed": [],
       "applied": true
     },
@@ -11756,7 +11959,7 @@
         "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": true,
+        "binge": false,
         "paramount": false,
         "appleTv": false,
         "hboMax": false
@@ -11790,9 +11993,7 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [
-        "binge"
-      ],
+      "removed": [],
       "applied": true
     },
     {
@@ -11980,7 +12181,7 @@
       "new": {
         "netflix": false,
         "stan": true,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -11992,7 +12193,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "primeVideo"
+      ],
       "applied": true
     },
     {
@@ -12129,7 +12332,7 @@
       },
       "new": {
         "netflix": false,
-        "stan": true,
+        "stan": false,
         "primeVideo": true,
         "disneyPlus": false,
         "binge": false,
@@ -12142,7 +12345,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "stan"
+      ],
       "applied": true
     },
     {
@@ -12182,7 +12387,7 @@
         "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": true,
+        "binge": false,
         "paramount": false,
         "appleTv": false,
         "hboMax": false
@@ -12192,7 +12397,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "binge"
+      ],
       "applied": true
     },
     {
@@ -12726,7 +12933,7 @@
         ]
       },
       "new": {
-        "netflix": true,
+        "netflix": false,
         "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
@@ -12740,7 +12947,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "netflix"
+      ],
       "applied": true
     },
     {
@@ -12972,7 +13181,7 @@
       "new": {
         "netflix": false,
         "stan": true,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -12984,7 +13193,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "primeVideo"
+      ],
       "applied": true
     },
     {
@@ -13172,7 +13383,7 @@
       "new": {
         "netflix": false,
         "stan": false,
-        "primeVideo": false,
+        "primeVideo": true,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -13183,7 +13394,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "primeVideo"
+      ],
       "removed": [],
       "applied": true
     },
@@ -13220,9 +13433,9 @@
         ]
       },
       "new": {
-        "netflix": false,
+        "netflix": true,
         "stan": true,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -13233,8 +13446,12 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
-      "removed": [],
+      "added": [
+        "netflix"
+      ],
+      "removed": [
+        "primeVideo"
+      ],
       "applied": true
     },
     {
@@ -13420,7 +13637,7 @@
         ]
       },
       "new": {
-        "netflix": true,
+        "netflix": false,
         "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
@@ -13434,7 +13651,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "netflix"
+      ],
       "applied": true
     },
     {
@@ -13529,10 +13748,7 @@
         "appleTv": false,
         "hboMax": false
       },
-      "newRentBuy": [
-        "Amazon",
-        "Apple TV"
-      ],
+      "newRentBuy": [],
       "added": [],
       "removed": [],
       "applied": true
@@ -13548,7 +13764,7 @@
       "old": {
         "netflix": false,
         "stan": false,
-        "primeVideo": false,
+        "primeVideo": true,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -13583,9 +13799,7 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "primeVideo"
-      ],
+      "added": [],
       "removed": [],
       "applied": true
     },
@@ -13695,7 +13909,7 @@
       "old": {
         "netflix": false,
         "stan": true,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -13726,14 +13940,9 @@
         "appleTv": false,
         "hboMax": false
       },
-      "newRentBuy": [
-        "Amazon",
-        "Apple TV"
-      ],
+      "newRentBuy": [],
       "added": [],
-      "removed": [
-        "primeVideo"
-      ],
+      "removed": [],
       "applied": true
     },
     {
@@ -14151,7 +14360,7 @@
         "title": "Argo",
         "year": 2012,
         "url": "https://www.justwatch.com/au/movie/argo",
-        "imdb": "tt3021122",
+        "imdb": "tt1024648",
         "directors": [
           "Ben Affleck"
         ]
@@ -14288,7 +14497,7 @@
         "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
-        "paramount": false,
+        "paramount": true,
         "appleTv": false,
         "hboMax": false
       },
@@ -14320,9 +14529,7 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "paramount"
-      ],
+      "added": [],
       "removed": [],
       "applied": true
     },
@@ -14613,7 +14820,7 @@
         "stan": true,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": true,
         "appleTv": false,
         "hboMax": false
@@ -14622,7 +14829,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "binge"
+      ],
       "removed": [],
       "applied": true
     },
@@ -14763,7 +14972,7 @@
         "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": false,
         "appleTv": false,
         "hboMax": true
@@ -14772,7 +14981,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "binge"
+      ],
       "removed": [],
       "applied": true
     },
@@ -15031,7 +15242,7 @@
       "old": {
         "netflix": false,
         "stan": false,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -15067,9 +15278,7 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [
-        "primeVideo"
-      ],
+      "removed": [],
       "applied": true
     },
     {
@@ -15409,7 +15618,7 @@
         "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": false,
         "appleTv": false,
         "hboMax": false
@@ -15418,7 +15627,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "binge"
+      ],
       "removed": [],
       "applied": true
     },
@@ -15481,11 +15692,11 @@
       "reasons": [],
       "director_check": "match",
       "old": {
-        "netflix": true,
+        "netflix": false,
         "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": false,
         "appleTv": false,
         "hboMax": false
@@ -15518,12 +15729,8 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "binge"
-      ],
-      "removed": [
-        "netflix"
-      ],
+      "added": [],
+      "removed": [],
       "applied": true
     },
     {
@@ -15636,8 +15843,8 @@
       "director_check": "match",
       "old": {
         "netflix": false,
-        "stan": false,
-        "primeVideo": true,
+        "stan": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -15672,12 +15879,8 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "stan"
-      ],
-      "removed": [
-        "primeVideo"
-      ],
+      "added": [],
+      "removed": [],
       "applied": true
     },
     {
@@ -16547,7 +16750,7 @@
         ]
       },
       "new": {
-        "netflix": false,
+        "netflix": true,
         "stan": true,
         "primeVideo": true,
         "disneyPlus": false,
@@ -16560,7 +16763,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "netflix"
+      ],
       "removed": [],
       "applied": true
     },
@@ -16625,7 +16830,7 @@
       "old": {
         "netflix": false,
         "stan": true,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -16633,7 +16838,6 @@
         "hboMax": false
       },
       "oldRentBuy": [
-        "Amazon",
         "Apple TV"
       ],
       "jw": {
@@ -16657,12 +16861,11 @@
         "hboMax": false
       },
       "newRentBuy": [
+        "Amazon",
         "Apple TV"
       ],
       "added": [],
-      "removed": [
-        "primeVideo"
-      ],
+      "removed": [],
       "applied": true
     },
     {
@@ -16842,13 +17045,13 @@
         "title": "The 40 Year-Old Virgin",
         "year": 2005,
         "url": "https://www.justwatch.com/au/movie/the-40-year-old-virgin",
-        "imdb": "tt39076576",
+        "imdb": "tt0405422",
         "directors": [
           "Judd Apatow"
         ]
       },
       "new": {
-        "netflix": true,
+        "netflix": false,
         "stan": true,
         "primeVideo": false,
         "disneyPlus": false,
@@ -16862,7 +17065,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "netflix"
+      ],
       "applied": true
     },
     {
@@ -17001,7 +17206,7 @@
         "netflix": false,
         "stan": true,
         "primeVideo": false,
-        "disneyPlus": false,
+        "disneyPlus": true,
         "binge": true,
         "paramount": false,
         "appleTv": false,
@@ -17011,7 +17216,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "disneyPlus"
+      ],
       "removed": [],
       "applied": true
     },
@@ -17028,7 +17235,7 @@
         "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": true,
         "appleTv": false,
         "hboMax": false
@@ -17057,13 +17264,8 @@
         "appleTv": false,
         "hboMax": false
       },
-      "newRentBuy": [
-        "Amazon",
-        "Apple TV"
-      ],
-      "added": [
-        "binge"
-      ],
+      "newRentBuy": [],
+      "added": [],
       "removed": [],
       "applied": true
     },
@@ -17292,7 +17494,7 @@
       "jw": {
         "id": "tm110632",
         "title": "25th Hour",
-        "year": 2003,
+        "year": 2002,
         "url": "https://www.justwatch.com/au/movie/25th-hour",
         "imdb": "tt0307901",
         "directors": [
@@ -17880,7 +18082,7 @@
         "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": false,
         "appleTv": false,
         "hboMax": false
@@ -17902,7 +18104,7 @@
       "new": {
         "netflix": false,
         "stan": false,
-        "primeVideo": false,
+        "primeVideo": true,
         "disneyPlus": false,
         "binge": true,
         "paramount": false,
@@ -17914,7 +18116,7 @@
         "Apple TV"
       ],
       "added": [
-        "binge"
+        "primeVideo"
       ],
       "removed": [],
       "applied": true
@@ -17956,7 +18158,7 @@
         "stan": false,
         "primeVideo": true,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": true,
         "appleTv": false,
         "hboMax": false
@@ -17965,7 +18167,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "binge"
+      ],
       "removed": [],
       "applied": true
     },
@@ -18059,14 +18263,16 @@
         "binge": false,
         "paramount": false,
         "appleTv": false,
-        "hboMax": true
+        "hboMax": false
       },
       "newRentBuy": [
         "Amazon",
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "hboMax"
+      ],
       "applied": true
     },
     {
@@ -18104,7 +18310,7 @@
       "new": {
         "netflix": false,
         "stan": false,
-        "primeVideo": false,
+        "primeVideo": true,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -18115,7 +18321,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "primeVideo"
+      ],
       "removed": [],
       "applied": true
     },
@@ -18156,7 +18364,7 @@
         "stan": true,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": true,
+        "binge": false,
         "paramount": true,
         "appleTv": false,
         "hboMax": false
@@ -18166,7 +18374,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "binge"
+      ],
       "applied": true
     },
     {
@@ -18258,13 +18468,16 @@
         "binge": true,
         "paramount": false,
         "appleTv": false,
-        "hboMax": true
+        "hboMax": false
       },
       "newRentBuy": [
+        "Amazon",
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "hboMax"
+      ],
       "applied": true
     },
     {
@@ -18504,7 +18717,7 @@
         "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": false,
         "appleTv": false,
         "hboMax": false
@@ -18513,7 +18726,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "binge"
+      ],
       "removed": [],
       "applied": true
     },
@@ -18727,7 +18942,7 @@
       "director_check": "match",
       "old": {
         "netflix": false,
-        "stan": true,
+        "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
@@ -18764,9 +18979,7 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [
-        "stan"
-      ],
+      "removed": [],
       "applied": true
     },
     {
@@ -18928,7 +19141,7 @@
       "reasons": [],
       "director_check": "match",
       "old": {
-        "netflix": false,
+        "netflix": true,
         "stan": true,
         "primeVideo": true,
         "disneyPlus": false,
@@ -18965,9 +19178,7 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "netflix"
-      ],
+      "added": [],
       "removed": [],
       "applied": true
     },
@@ -19202,7 +19413,7 @@
         "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": true,
         "appleTv": false,
         "hboMax": false
@@ -19211,7 +19422,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "binge"
+      ],
       "removed": [],
       "applied": true
     },
@@ -19234,8 +19447,7 @@
         "hboMax": false
       },
       "oldRentBuy": [
-        "Amazon",
-        "Apple TV"
+        "Amazon"
       ],
       "jw": {
         "id": "tm188690",
@@ -19299,7 +19511,7 @@
       "new": {
         "netflix": false,
         "stan": false,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -19311,7 +19523,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "primeVideo"
+      ],
       "applied": true
     },
     {
@@ -19323,7 +19537,7 @@
       "reasons": [],
       "director_check": "match",
       "old": {
-        "netflix": false,
+        "netflix": true,
         "stan": true,
         "primeVideo": true,
         "disneyPlus": false,
@@ -19360,9 +19574,7 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "netflix"
-      ],
+      "added": [],
       "removed": [],
       "applied": true
     },
@@ -19400,7 +19612,7 @@
       },
       "new": {
         "netflix": false,
-        "stan": true,
+        "stan": false,
         "primeVideo": true,
         "disneyPlus": false,
         "binge": false,
@@ -19413,7 +19625,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "stan"
+      ],
       "applied": true
     },
     {
@@ -19477,7 +19691,7 @@
       "old": {
         "netflix": false,
         "stan": false,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -19513,9 +19727,7 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [
-        "primeVideo"
-      ],
+      "removed": [],
       "applied": true
     },
     {
@@ -19602,7 +19814,7 @@
       },
       "new": {
         "netflix": false,
-        "stan": false,
+        "stan": true,
         "primeVideo": true,
         "disneyPlus": false,
         "binge": false,
@@ -19614,7 +19826,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "stan"
+      ],
       "removed": [],
       "applied": true
     },
@@ -19655,7 +19869,7 @@
         "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": true,
+        "binge": false,
         "paramount": false,
         "appleTv": false,
         "hboMax": false
@@ -19665,7 +19879,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "binge"
+      ],
       "applied": true
     },
     {
@@ -19829,10 +20045,10 @@
       "old": {
         "netflix": false,
         "stan": true,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
-        "paramount": false,
+        "paramount": true,
         "appleTv": false,
         "hboMax": false
       },
@@ -19864,12 +20080,8 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "paramount"
-      ],
-      "removed": [
-        "primeVideo"
-      ],
+      "added": [],
+      "removed": [],
       "applied": true
     },
     {
@@ -19883,7 +20095,7 @@
       "old": {
         "netflix": false,
         "stan": false,
-        "primeVideo": false,
+        "primeVideo": true,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -19918,9 +20130,7 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "primeVideo"
-      ],
+      "added": [],
       "removed": [],
       "applied": true
     },
@@ -20107,7 +20317,7 @@
         ]
       },
       "new": {
-        "netflix": false,
+        "netflix": true,
         "stan": true,
         "primeVideo": false,
         "disneyPlus": false,
@@ -20120,7 +20330,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "netflix"
+      ],
       "removed": [],
       "applied": true
     },
@@ -20185,7 +20397,7 @@
       "old": {
         "netflix": false,
         "stan": true,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -20221,9 +20433,7 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [
-        "primeVideo"
-      ],
+      "removed": [],
       "applied": true
     },
     {
@@ -20310,7 +20520,7 @@
         ]
       },
       "new": {
-        "netflix": false,
+        "netflix": true,
         "stan": true,
         "primeVideo": true,
         "disneyPlus": false,
@@ -20323,7 +20533,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "netflix"
+      ],
       "removed": [],
       "applied": true
     },
@@ -20386,7 +20598,7 @@
       "reasons": [],
       "director_check": "match",
       "old": {
-        "netflix": false,
+        "netflix": true,
         "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
@@ -20411,7 +20623,7 @@
       },
       "new": {
         "netflix": true,
-        "stan": false,
+        "stan": true,
         "primeVideo": false,
         "disneyPlus": false,
         "binge": true,
@@ -20424,7 +20636,7 @@
         "Apple TV"
       ],
       "added": [
-        "netflix"
+        "stan"
       ],
       "removed": [],
       "applied": true
@@ -20615,7 +20827,7 @@
         "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": true,
+        "binge": false,
         "paramount": false,
         "appleTv": false,
         "hboMax": false
@@ -20624,7 +20836,9 @@
         "Amazon"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "binge"
+      ],
       "applied": true
     },
     {
@@ -20664,7 +20878,7 @@
         "stan": true,
         "primeVideo": true,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": false,
         "appleTv": false,
         "hboMax": false
@@ -20673,7 +20887,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "binge"
+      ],
       "removed": [],
       "applied": true
     },
@@ -20943,7 +21159,7 @@
         "binge": false,
         "paramount": false,
         "appleTv": false,
-        "hboMax": false
+        "hboMax": true
       },
       "oldRentBuy": [
         "Amazon",
@@ -20973,9 +21189,7 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "hboMax"
-      ],
+      "added": [],
       "removed": [],
       "applied": true
     },
@@ -21013,10 +21227,10 @@
       },
       "new": {
         "netflix": false,
-        "stan": false,
+        "stan": true,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": false,
         "appleTv": false,
         "hboMax": false
@@ -21025,7 +21239,10 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "stan",
+        "binge"
+      ],
       "removed": [],
       "applied": true
     },
@@ -21266,7 +21483,7 @@
         "stan": true,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": true,
         "appleTv": false,
         "hboMax": false
@@ -21275,7 +21492,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "binge"
+      ],
       "removed": [],
       "applied": true
     },
@@ -21755,7 +21974,7 @@
       },
       "new": {
         "netflix": true,
-        "stan": true,
+        "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
         "binge": true,
@@ -21768,7 +21987,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "stan"
+      ],
       "applied": true
     },
     {
@@ -21804,7 +22025,7 @@
         ]
       },
       "new": {
-        "netflix": true,
+        "netflix": false,
         "stan": true,
         "primeVideo": false,
         "disneyPlus": false,
@@ -21818,7 +22039,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "netflix"
+      ],
       "applied": true
     },
     {
@@ -21905,7 +22128,7 @@
         "netflix": false,
         "stan": true,
         "primeVideo": false,
-        "disneyPlus": true,
+        "disneyPlus": false,
         "binge": false,
         "paramount": true,
         "appleTv": false,
@@ -21916,7 +22139,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "disneyPlus"
+      ],
       "applied": true
     },
     {
@@ -22004,7 +22229,7 @@
       "new": {
         "netflix": false,
         "stan": true,
-        "primeVideo": false,
+        "primeVideo": true,
         "disneyPlus": false,
         "binge": true,
         "paramount": false,
@@ -22015,7 +22240,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "primeVideo"
+      ],
       "removed": [],
       "applied": true
     },
@@ -22034,7 +22261,7 @@
         "disneyPlus": false,
         "binge": true,
         "paramount": true,
-        "appleTv": false,
+        "appleTv": true,
         "hboMax": false
       },
       "oldRentBuy": [
@@ -22046,7 +22273,7 @@
         "title": "Jaws",
         "year": 1975,
         "url": "https://www.justwatch.com/au/movie/jaws",
-        "imdb": "tt43649956",
+        "imdb": "tt0073195",
         "directors": [
           "Steven Spielberg"
         ]
@@ -22065,9 +22292,7 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "appleTv"
-      ],
+      "added": [],
       "removed": [],
       "applied": true
     },
@@ -22181,7 +22406,7 @@
       "director_check": "match",
       "old": {
         "netflix": false,
-        "stan": true,
+        "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
@@ -22218,9 +22443,7 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [
-        "stan"
-      ],
+      "removed": [],
       "applied": true
     },
     {
@@ -22312,7 +22535,7 @@
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
-        "appleTv": true,
+        "appleTv": false,
         "hboMax": false
       },
       "newRentBuy": [
@@ -22320,7 +22543,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "appleTv"
+      ],
       "applied": true
     },
     {
@@ -22605,11 +22830,11 @@
         ]
       },
       "new": {
-        "netflix": true,
+        "netflix": false,
         "stan": false,
         "primeVideo": false,
         "disneyPlus": false,
-        "binge": false,
+        "binge": true,
         "paramount": false,
         "appleTv": false,
         "hboMax": false
@@ -22618,8 +22843,12 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
-      "removed": [],
+      "added": [
+        "binge"
+      ],
+      "removed": [
+        "netflix"
+      ],
       "applied": true
     },
     {
@@ -22955,7 +23184,7 @@
         ]
       },
       "new": {
-        "netflix": false,
+        "netflix": true,
         "stan": true,
         "primeVideo": false,
         "disneyPlus": false,
@@ -22968,7 +23197,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "netflix"
+      ],
       "removed": [],
       "applied": true
     },
@@ -23255,7 +23486,7 @@
         ]
       },
       "new": {
-        "netflix": true,
+        "netflix": false,
         "stan": true,
         "primeVideo": false,
         "disneyPlus": false,
@@ -23269,7 +23500,9 @@
         "Apple TV"
       ],
       "added": [],
-      "removed": [],
+      "removed": [
+        "netflix"
+      ],
       "applied": true
     },
     {
@@ -23307,7 +23540,7 @@
       "new": {
         "netflix": false,
         "stan": false,
-        "primeVideo": false,
+        "primeVideo": true,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -23318,7 +23551,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "primeVideo"
+      ],
       "removed": [],
       "applied": true
     },
@@ -23332,7 +23567,7 @@
       "director_check": "match",
       "old": {
         "netflix": true,
-        "stan": false,
+        "stan": true,
         "primeVideo": false,
         "disneyPlus": false,
         "binge": true,
@@ -23368,9 +23603,7 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "stan"
-      ],
+      "added": [],
       "removed": [],
       "applied": true
     },
@@ -23435,7 +23668,7 @@
       "old": {
         "netflix": false,
         "stan": true,
-        "primeVideo": true,
+        "primeVideo": false,
         "disneyPlus": false,
         "binge": false,
         "paramount": false,
@@ -23466,14 +23699,9 @@
         "appleTv": false,
         "hboMax": false
       },
-      "newRentBuy": [
-        "Amazon",
-        "Apple TV"
-      ],
+      "newRentBuy": [],
       "added": [],
-      "removed": [
-        "primeVideo"
-      ],
+      "removed": [],
       "applied": true
     },
     {
@@ -23489,7 +23717,7 @@
         "stan": true,
         "primeVideo": false,
         "disneyPlus": true,
-        "binge": false,
+        "binge": true,
         "paramount": true,
         "appleTv": true,
         "hboMax": false
@@ -23522,9 +23750,7 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [
-        "binge"
-      ],
+      "added": [],
       "removed": [],
       "applied": true
     },
@@ -23563,7 +23789,7 @@
       "new": {
         "netflix": false,
         "stan": false,
-        "primeVideo": false,
+        "primeVideo": true,
         "disneyPlus": false,
         "binge": true,
         "paramount": false,
@@ -23574,7 +23800,9 @@
         "Amazon",
         "Apple TV"
       ],
-      "added": [],
+      "added": [
+        "primeVideo"
+      ],
       "removed": [],
       "applied": true
     },
